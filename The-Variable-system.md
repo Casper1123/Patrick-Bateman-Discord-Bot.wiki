@@ -28,7 +28,7 @@ The server the command is ran in.
 - `guild.id`* the server's id.
 - `guild.name`* the server's name.
 <BR>
-This also has the guild's owner. In case you ever need it. Don't be too annoying.
+This also has the guild's owner. In case you ever need it. Don't be too annoying. <BR>
 - `guild.owner.account`* the account name of the server's owner.
 - `guild.owner.name`* the (nick)name of the server's owner.
 - `guild.owner.id`* the account id of the server's owner.
