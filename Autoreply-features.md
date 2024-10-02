@@ -17,4 +17,4 @@ This works as follows: <BR>
  If so, he takes a random reply for that alias and stores it. <BR>
  Once he's done with every alias, he picks a random reply he has stored and sends it. <BR>
  Replies have Weight to them, which partially determines the likelyhood that the reply is selected for an Alias. <BR>
- *To see how this works, please reference [ListenerCog.py](https://github.com/Casper1123/Patrick-Bateman-Discord-Bot/blob/main/Cogs/ListenerCog.py) and [ReplyManager.py](https://github.com/Casper1123/Patrick-Bateman-Discord-Bot/blob/main/Managers/ReplyManager.py).*
+ *To see how this works, please refer to [ListenerCog.py](https://github.com/Casper1123/Patrick-Bateman-Discord-Bot/blob/main/Cogs/ListenerCog.py) and [ReplyManager.py](https://github.com/Casper1123/Patrick-Bateman-Discord-Bot/blob/main/Managers/ReplyManager.py).*
