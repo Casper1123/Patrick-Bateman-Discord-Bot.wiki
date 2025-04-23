@@ -60,12 +60,12 @@ Command variables (more commonly known as functions) take parameters to work pro
 Make sure to mark the ending of each option properly. The `,` in between is not mandatory, however using " or ' is. If you want to use these characters inside your choices safely, put a \ in front of it.
 > ex: `{choice:"option1","option2 even has a variable: {rand:0,1}"}` <BR>
 > ex: `{choice:"This option has no choice."'{choice:'Stacked choices'"and interchanged bounding characters!"}'}`
-### tru_[op]([num])
-> This command variable only works on servers.
+### tru_[op]\(\[num])
+_This command variable only works on servers._ <BR>
 tru (aka True Random User) ironically enough allows you to semi-randomly use user information. <BR>
 It requires an operation and a number.
 Supported operations: `name, acc, id` _where acc = account, the global default name of the user._ <BR>
 The server list is shuffled and the number is used to index this shuffled list. If the number is too large or small, it loops. This means that sometimes, two different numbers might equal the same user. <BR>
 Throughout your entire statement (be it fact or something else), these users will stay the same, so no matter where you use tru, tru(0) will stay the same (hence why it's semi-random, you can always get the same random user if you please)
-> ex: `<@{tru_id(0)}> challenges <@{tru_id(1)}> to a duel!`
+> ex: `<@{tru_id(0)}> challenges <@{tru_id(1)}> to a duel!` <BR>
 > ex: `{tru_name(0)} is cool.`
